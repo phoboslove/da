@@ -1,0 +1,6 @@
+requests
+pymupdf
+easyocr
+opencv-python
+torch
+
